@@ -1,1 +1,0 @@
-[search for linux words](https://git.io/linux)
